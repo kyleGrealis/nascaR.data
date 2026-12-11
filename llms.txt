@@ -6,6 +6,8 @@ status](https://www.r-pkg.org/badges/version/nascaR.data)](https://CRAN.R-projec
 downloads](https://cranlogs.r-pkg.org/badges/nascaR.data)](https://cran.r-project.org/package=nascaR.data)
 [![CRAN
 downloads](https://cranlogs.r-pkg.org/badges/grand-total/nascaR.data)](https://cran.r-project.org/package=nascaR.data)
+[![Dataset
+downloads](https://img.shields.io/endpoint?url=https://nascar.kylegrealis.com/badge)](https://shiny.kylegrealis.com/r2-dashboard/)
 
 ------------------------------------------------------------------------
 

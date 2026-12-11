@@ -147,7 +147,7 @@ cup_series |>
     ##   <chr>   <int>      <dbl> <dbl>    <int>
     ## 1 road       35       12.7     3      125
     ## 2 dirt        3       14       1      100
-    ## 3 paved     207       14.4    10     3274
+    ## 3 paved     210       14.5    10     3323
     ## 4 NA          4       20.2     0       10
 
 Road courses show a strong average finish, but let’s visualize
@@ -319,9 +319,9 @@ martinsville_comparison
     ## # A tibble: 3 × 6
     ##   Driver           races  wins avg_finish avg_start laps_led
     ##   <chr>            <int> <dbl>      <dbl>     <dbl>    <int>
-    ## 1 Kyle Larson         11     1        6.5       7.5      332
-    ## 2 William Byron       13     3       10.1      10        670
-    ## 3 Christopher Bell    13     1       14.2      14.9      184
+    ## 1 Kyle Larson         12     1        6.7       7.2      332
+    ## 2 William Byron       14     4        9.4       9.9     1032
+    ## 3 Christopher Bell    14     1       13.9      14.9      184
 
 This comparison shows how different drivers perform at the same track,
 accounting for starting position, finishing position, and laps led.
